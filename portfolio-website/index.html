@@ -5,6 +5,12 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>portfolio-website</title>
+    <script>
+      // Apply the saved/system theme before the page renders to avoid a flash of the wrong colors
+      document.documentElement.dataset.theme =
+        localStorage.getItem('theme') ||
+        (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+    </script>
   </head>
   <body>
     <div id="root"></div>

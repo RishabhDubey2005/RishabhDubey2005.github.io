@@ -1,8 +1,10 @@
 function Home() {
   return (
     <section id="home" className="section home">
-      <h1>Hi, I'm Rishabh Dubey</h1>
-      <p className="tagline">Your title or a one-line introduction goes here.</p>
+      <h4>Welcome to my Portfolio Site</h4>
+      <h1><span style={{fontSize: '5.5rem'}}>Rishabh Dubey</span></h1>
+      <p className="tagline"><strong>Computer Science</strong> Student with a Minor in <strong>Economics Analytics</strong> at {' '}
+        <span style={{color: '#C5050C', fontWeight: 'bold'}}>University of Wisconsin-Madison</span>{''}</p>
       <div className="home-buttons">
         <a href="#projects" className="btn">View My Work</a>
         <a href="#contact" className="btn btn-outline">Get In Touch</a>

@@ -201,9 +201,81 @@
   margin: 1rem 0;
 }
 
+/* Project tech tags match the page background (black in dark mode, white in
+   light mode) and flip to the opposite colour on hover */
+.tech li {
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.85rem;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.tech li:hover {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+
 .meta {
   color: var(--text-muted);
   margin-bottom: 0.5rem;
+}
+
+/* About: coursework */
+.coursework-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.coursework-card {
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.coursework-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--text);
+}
+
+.coursework-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.coursework-header h4 {
+  font-size: 1.1rem;
+}
+
+.course-count {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.course-list li {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  font-size: 0.85rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.course-list li:hover {
+  background: var(--text);
+  color: var(--bg);
 }
 
 /* Experiences */
@@ -220,11 +292,87 @@
   gap: 1.5rem;
 }
 
+/* Cards stretch to the same height, with the links pinned to the bottom */
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.project-link svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* The play triangle in the YouTube icon takes the button's background colour */
+.project-link .icon-cutout {
+  fill: var(--bg);
+  transition: fill 0.2s;
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+  outline: none;
+}
+
+.project-link:hover .icon-cutout,
+.project-link:focus-visible .icon-cutout {
+  fill: var(--text);
+}
+
 /* Skills */
+/* Skill cards are laid out two per row, stacking to one per row on phones */
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Skill tags match the page background (black in dark mode, white in
+   light mode) and flip to the opposite colour on hover */
+.skills .skill-tag {
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.85rem;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.skills .skill-tag:hover {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
 }
 
 /* Contact */

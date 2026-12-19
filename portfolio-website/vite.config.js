@@ -5,8 +5,8 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
-    base: '/',
-    apply: 'serve',
+    base: '/RishabhDubey2005.github.io'
+    // apply: 'serve',
   },
   plugins: [react()],
 })

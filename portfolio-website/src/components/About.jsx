@@ -29,8 +29,15 @@ const achievements = [
   {
     title: '2025 MadHacks 2nd Place',
     year: 'Fall 2025'
+  },
+  {
+    title: 'Supply Chain Management Exploration Badge',
+    year: 'Fall 2026'
   }
 ]
+
+const interests = ['Databases', 'AI/ML', 'Supply Chain', 'Football', 'Running'];
+
 function About() {
   return (
     <section id="about" className="section">
@@ -58,12 +65,22 @@ function About() {
           </div>
         ))}
       </div>
+      <div>
       <h3>Achievements</h3>
       <ul className="achievements-list">
         {achievements.map((achievement, index) => (
           <li key={index}>{achievement.title} ({achievement.year})</li>
         ))}
       </ul>
+      </div>
+      <div>
+        <h3>Interests</h3>
+        <ul className="interests-list">
+          {interests.map((interest) => (
+            <li key={interest} className="interest-tag">{interest}</li>
+          ))}
+        </ul>
+      </div>
     </section>
   )
 }

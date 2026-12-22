@@ -48,9 +48,14 @@ const projects = [
   {
     title: 'Mad Eats',
     description: ['Worked with a partner to develop a full-stack web application using React.js to provide a platform for people to discover, like, and share the top 50 restaurants in Madison, WI.', 'Developed a static API using JSON to store restaurant data from different websites.', 'Integrated local storage to allow users to save their favorite restaurants and view them later.'],
-    tech: ['React.js', 'HTML/CSS', 'JSON'],
+    tech: ['React.js', 'HTML/CSS', 'JSON', 'Git Static API'],
     links: {
     },
+  },
+  {
+    title: 'Badger Chat Mini Application',
+    description: ['Built a mobile chat application, allowing users with valid credentials to post or delete messages.', 'Utlized REST APIs to manage and store data including login, registration, post, and delete messages.'],
+    tech: ['React-Native', 'REST APIs', 'React Expo']
   },
   {
     title: 'Factify',

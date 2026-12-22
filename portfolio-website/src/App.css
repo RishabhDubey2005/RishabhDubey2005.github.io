@@ -278,6 +278,36 @@
   color: var(--bg);
 }
 
+/* About: interests */
+/* Interests sit in a wrapping row of pills. On hover the pill fills with the
+   text colour (white in dark mode, black in light mode) and the label flips
+   to the page background colour so it stays readable */
+.interests-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+}
+
+.interest-tag {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 0.9rem;
+  cursor: default;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.interest-tag:hover {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+  transform: translateY(-2px);
+}
+
 /* Experiences */
 .timeline {
   display: flex;
